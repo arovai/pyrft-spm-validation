@@ -1,15 +1,18 @@
 {
-  "pyrft_version": "0.1.0",
+  "pyrft_version": "0.2.0",
   "pyrft_source_sha256": {
-    "__init__.py": "8ad63234dfe82a55beb05901283068a4b0ba202b21b7d6d99fb271d71ba513b5",
-    "height.py": "957912a3a6029a9e786ec5816b91846d76dd3dc37719794ba1915baf7bb04b73"
+    "__init__.py": "72ad51999b3262d1bd90b8dd6756ed0694db76c5eac25b4bad9b7d5878ba3c80",
+    "cli.py": "fc7ba18e322433674f86259aea56d4f76a000bd72461e561b6f42edf4d3e02f5",
+    "height.py": "53eb15835026c9625e1e5df896e76cfad5035c86aef796f4f03b90051b7a409f",
+    "maps.py": "928f378fc66d663c8badaf8204106597ddeb75ae67d6f3b75480691b2b5d1587",
+    "spatial.py": "ab7de4a9043df2d905ece64414a8d38a54d3f870322e8cc4b7524d7ff7c09652"
   },
   "pyrft_git": null,
   "pyrft_install_origin": {
     "url": "https://github.com/arovai/pyrft.git",
     "vcs_info": {
-      "commit_id": "7a2d76a0107833795bf0eae71d5dd612885f8316",
-      "requested_revision": "7a2d76a0107833795bf0eae71d5dd612885f8316",
+      "commit_id": "b63532940f78999850132dcdc1bec9317b98058d",
+      "requested_revision": "b63532940f78999850132dcdc1bec9317b98058d",
       "vcs": "git"
     }
   },

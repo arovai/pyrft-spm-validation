@@ -81,3 +81,26 @@ see ci/README.md for activation.
 See [the current report](reports/comparison.md) for measured errors and provenance.
 Original SPM source: https://github.com/spm/spm/tree/25.01.02.
 GPL-2.0-only; see LICENSE. No MATLAB/SPM binaries are distributed.
+
+## Spatial neuroimaging comparisons (pyrft 0.2)
+
+```bash
+python scripts/compare_spatial.py
+# Explicit regeneration of matched inputs and actual SPM references:
+python scripts/compare_spatial.py --generate --run-spm --spm /path/to/spm --matlab /path/to/matlab
+```
+
+`data/spatial/` contains deterministic NIfTI inputs, mask geometry cases, explicit
+interior derivative masks and versioned reference outputs. Fifty-five comparisons
+cover complete-cell mask geometry, global residual smoothness (full stacks and
+standardized subsets), raw-residual normalization, and resulting Z/T thresholds.
+Input fingerprints prevent reuse of mismatched references.
+
+SPM receives the **same interior derivative anchors** as pyrft. Its default
+full-mask derivative-boundary behavior is not claimed to be equivalent. The
+full search mask is used for resels after estimating smoothness on the anchors.
+The map-only approximation is not compared to the residual estimator. These are
+software/arithmetic comparisons, not scientific calibration studies.
+
+Reports are in reports/spatial.{json,md}; spatial comparison needs the pyrft
+`nifti` extra. requirements.txt pins it alongside the package revision.

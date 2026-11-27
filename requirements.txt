@@ -1,2 +1,2 @@
-# Pin the exact package implementation compared by this repository.
-pyrft @ git+https://github.com/arovai/pyrft.git@7a2d76a0107833795bf0eae71d5dd612885f8316
+# Exact package revision and optional image adapter used by the comparisons.
+pyrft[nifti] @ git+https://github.com/arovai/pyrft.git@b63532940f78999850132dcdc1bec9317b98058d

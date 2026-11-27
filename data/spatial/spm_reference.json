@@ -1,0 +1,280 @@
+{
+  "geometry": [
+    {
+      "id": "box-[3.0, 4.0, 5.0]",
+      "resels": [
+        1,
+        11.616666666666667,
+        44.43333333333333,
+        56
+      ]
+    },
+    {
+      "id": "box-[7.0, 7.0, 7.0]",
+      "resels": [
+        1,
+        6.428571428571428,
+        13.755102040816325,
+        9.795918367346937
+      ]
+    },
+    {
+      "id": "ellipsoid-[3.0, 4.0, 5.0]",
+      "resels": [
+        1,
+        8.483333333333334,
+        19.3,
+        11.866666666666667
+      ]
+    },
+    {
+      "id": "ellipsoid-[7.0, 7.0, 7.0]",
+      "resels": [
+        1,
+        4.714285714285714,
+        5.999999999999999,
+        2.0758017492711365
+      ]
+    },
+    {
+      "id": "hollow-[3.0, 4.0, 5.0]",
+      "resels": [
+        2,
+        3.133333333333333,
+        27.8,
+        7.933333333333334
+      ]
+    },
+    {
+      "id": "hollow-[7.0, 7.0, 7.0]",
+      "resels": [
+        2,
+        1.7142857142857142,
+        8.653061224489795,
+        1.387755102040816
+      ]
+    },
+    {
+      "id": "disconnected-[3.0, 4.0, 5.0]",
+      "resels": [
+        2,
+        7.166666666666666,
+        8.5,
+        3.333333333333333
+      ]
+    },
+    {
+      "id": "disconnected-[7.0, 7.0, 7.0]",
+      "resels": [
+        2,
+        3.9999999999999996,
+        2.6530612244897953,
+        0.5830903790087462
+      ]
+    },
+    {
+      "id": "perforated-[3.0, 4.0, 5.0]",
+      "resels": [
+        55,
+        -100.31666666666666,
+        112.75,
+        43.03333333333333
+      ]
+    },
+    {
+      "id": "perforated-[7.0, 7.0, 7.0]",
+      "resels": [
+        55,
+        -55.14285714285714,
+        34.77551020408163,
+        7.527696793002914
+      ]
+    }
+  ],
+  "residuals": [
+    {
+      "id": "box-6",
+      "fwhm_vox": [
+        4.374446356086377,
+        5.340578295975651,
+        6.33990264220354
+      ],
+      "resels": [
+        1,
+        8.532787659622048,
+        24.154056000170346,
+        22.68534074878837
+      ],
+      "threshold_z": 3.722088150695783,
+      "threshold_t": 4.385382678427769
+    },
+    {
+      "id": "box-12",
+      "fwhm_vox": [
+        3.837153336391488,
+        4.774822333384431,
+        5.742066776378677
+      ],
+      "resels": [
+        1,
+        9.576469346409665,
+        30.381864559551538,
+        31.937775790681247
+      ],
+      "threshold_z": 3.8127924061058116,
+      "threshold_t": 4.524418957502209
+    },
+    {
+      "id": "ellipsoid-6",
+      "fwhm_vox": [
+        4.236133723194959,
+        5.334976811551718,
+        5.926927308806926
+      ],
+      "resels": [
+        1,
+        6.44716563520264,
+        11.236648667467309,
+        5.315549852026419
+      ],
+      "threshold_z": 3.3681837474915723,
+      "threshold_t": 3.8587821401858915
+    },
+    {
+      "id": "ellipsoid-12",
+      "fwhm_vox": [
+        3.675939160712698,
+        4.778990575428313,
+        5.352203411907904
+      ],
+      "resels": [
+        1,
+        7.264201785180546,
+        14.247502703187019,
+        7.5725629823657385
+      ],
+      "threshold_z": 3.4604056947501385,
+      "threshold_t": 3.991730457170806
+    },
+    {
+      "id": "hollow-6",
+      "fwhm_vox": [
+        4.105293196528137,
+        5.272421804789685,
+        6.139307006510745
+      ],
+      "resels": [
+        2,
+        2.3845558210218796,
+        16.296861512671136,
+        3.582063448878621
+      ],
+      "threshold_z": 3.3667605793481097,
+      "threshold_t": 3.851214175618161
+    },
+    {
+      "id": "hollow-12",
+      "fwhm_vox": [
+        3.5944864294020427,
+        4.747563683435225,
+        5.500258030538976
+      ],
+      "resels": [
+        2,
+        2.6825914577927117,
+        20.573068165232726,
+        5.0712642560234995
+      ],
+      "threshold_z": 3.452936572592263,
+      "threshold_t": 3.974195282277954
+    },
+    {
+      "id": "disconnected-6",
+      "fwhm_vox": [
+        3.849198838867566,
+        5.149235000786325,
+        6.449778329029418
+      ],
+      "resels": [
+        2,
+        5.57083150216177,
+        5.134808739455427,
+        1.564487682500005
+      ],
+      "threshold_z": 3.0898438247116564,
+      "threshold_t": 3.4634294862713153
+    },
+    {
+      "id": "disconnected-12",
+      "fwhm_vox": [
+        3.355656833053185,
+        4.596568324330159,
+        5.540524270805555
+      ],
+      "resels": [
+        2,
+        6.36445338320904,
+        6.708021952975434,
+        2.340280278387836
+      ],
+      "threshold_z": 3.1849739706199127,
+      "threshold_t": 3.5951385886825253
+    },
+    {
+      "id": "perforated-6",
+      "fwhm_vox": [
+        4.402341426998179,
+        5.342120166905085,
+        6.270969877189664
+      ],
+      "resels": [
+        55,
+        -73.59107269608725,
+        61.3582880561455,
+        17.507500556000718
+      ],
+      "threshold_z": 3.7236670734673174,
+      "threshold_t": 4.390302479277831
+    },
+    {
+      "id": "perforated-12",
+      "fwhm_vox": [
+        3.836234983767217,
+        4.752371549167525,
+        5.660255107671348
+      ],
+      "resels": [
+        55,
+        -83.04887704908735,
+        77.97819038820506,
+        25.02099890684677
+      ],
+      "threshold_z": 3.819888494964795,
+      "threshold_t": 4.535390503313174
+    }
+  ],
+  "matlab_version": "23.2.0.2428915 (R2023b) Update 4",
+  "spm_contents": "% Statistical Parametric Mapping\n% Version 25.01.02 (SPM25) 23-Jan-2025\n%__________________________________________________________________________\n%  ___  ____  __  __\n% / __)(  _ \\(  \\/  )  \n% \\__ \\ )___/ )    (   Statistical Parametric Mapping\n% (___/(__)  (_/\\/\\_)  SPM - https://www.fil.ion.ucl.ac.uk/spm/\n%__________________________________________________________________________\n%\n% This Contents.m file holds the version ID for this release of SPM.\n%\n% Statistical Parametric Mapping refers to the construction and assessment \n% of spatially extended statistical processes used to test hypotheses about\n% functional imaging data.  These ideas have been instantiated in software \n% that is called SPM.\n%\n% The  SPM software package has been designed for the analysis of brain \n% imaging data  sequences.  The sequences can be a series of images from \n% different cohorts, or time-series from the same subject.  The current \n% release is designed for the analysis of fMRI, PET, SPECT, EEG and MEG.\n%\n% SPM is developed under the auspices of the Functional Imaging Laboratory\n% (FIL) at the Wellcome Centre for Human Neuroimaging, in the Queen Square\n% Institute of Neurology at University College London (UCL), UK.\n%\n% SPM is free software: you can redistribute it and/or modify it under the \n% terms of the GNU General Public License as published by the Free Software\n% Foundation, either version 2 of the License, or (at  your option) any\n% later version.\n%\n% See README.md for details of this release.\n%__________________________________________________________________________\n% Copyright (C) 1991,1994-2023 Wellcome Centre for Human Neuroimaging\n\n\n%==========================================================================\n% PROGRAMMERS NOTE:\n% This <Contents.m> is the contents file for SPM, used by spm('Ver') and\n% MATLAB's ver to recover version information.\n%   Line1: Toolbox Description\n%   Line2: Version YY.0M[.MICRO] (SPMYY) dd-mmm-yyyy\n% where SPMYY indicates the SPM version and YY.0M[.MICRO] is the revision:\n% (https://www.fil.ion.ucl.ac.uk/spm/docs/development/versioning/)\n% The github release action will automatically replace 00.00 and <date>\n% with the release tag and date of the release.\n%==========================================================================\n",
+  "inputs_sha256": {
+    "box-anchors.nii.gz": "fdd4a27b7e103f6871bedac7934b9755cbe9ad33aac6426b2483c3c1acf6ddd9",
+    "box.nii.gz": "fe6cb03089d06b23e8592d68fd764bb4ead522ec3d37a8864614a48f06b7e0a9",
+    "cases.json": "1ae01a1e941aefe602b1ed8c56fe689bb06c6e9ead065dd974932862f65a42c6",
+    "disconnected-anchors.nii.gz": "1ffdac521acaa57e239381affa8cb6bc0144780e5218c2492634f8d3d18e04a6",
+    "disconnected.nii.gz": "9ed463e6cf3fcf2d49b60766ed1644c39ddd6b627d0e66f14a44cfdb4325dfc2",
+    "ellipsoid-anchors.nii.gz": "198c5b373d5626c6d9128618c6bce10615cf7b881d8dee4b8432f095910818ca",
+    "ellipsoid.nii.gz": "40fae8e2ba8a358bf0635dc5f5c08d62d2f671e9a8f9d0e08fe6d8f85d0b7128",
+    "hollow-anchors.nii.gz": "06ba5f8d695d7da3c068f49c94bf8ea283fa4fc0af6ce10acf20071f816b148d",
+    "hollow.nii.gz": "9fcf897121813c178f1134c670d71db0cc20bc6d642acded282df2186d9ba54b",
+    "perforated-anchors.nii.gz": "712a9a5f85ec9cd22c90140cf9e02f084b17ade8836005fb46979879e2719cba",
+    "perforated.nii.gz": "b3f5a4e0e2fca63cdd0747e64c16af7babe00319928ec6a3e491fac89c041002",
+    "raw.nii.gz": "403537426a0ae0de435067cf5d7ba744c92b4619419cb6938b042d8017c31ac8",
+    "standardized.nii.gz": "d1f73eeb42ac463a85b669a31c52870c67c11817698cb07d4970f5b4d28de9b3"
+  },
+  "spm_sources_sha256": {
+    "spm_est_smoothness.m": "1e0aa7c260d721bb03e71982f7ed1234d4c9d0922bc6474abbc0edb6cb73ed0b",
+    "spm_resels_vol.m": "c4c79d66bbb738f0bc5bd9f1f035ab26eabd49940d18aebf2d1be2f0d188e398",
+    "src/spm_resels_vol.c": "fc83aa9b55042e78da1b3ea980b163e61fc82509253da0c64a61bd4d46550794",
+    "spm_sample_vol.m": "e205c0ce2dac1fa13899f0aceb5304ce0594d9dfd0df1e67978b83cb29137790",
+    "src/spm_vol_utils.c": "b78d0e61af153bdb3f8deb4b9f77be4f7d933a7caaf67e12cf4e5d04e94f6111"
+  }
+}
