@@ -1,0 +1,98 @@
+{
+  "pyrft_version": "0.1.0",
+  "pyrft_source_sha256": {
+    "__init__.py": "8ad63234dfe82a55beb05901283068a4b0ba202b21b7d6d99fb271d71ba513b5",
+    "height.py": "957912a3a6029a9e786ec5816b91846d76dd3dc37719794ba1915baf7bb04b73"
+  },
+  "pyrft_git": null,
+  "pyrft_install_origin": {
+    "url": "https://github.com/arovai/pyrft.git",
+    "vcs_info": {
+      "commit_id": "7a2d76a0107833795bf0eae71d5dd612885f8316",
+      "requested_revision": "7a2d76a0107833795bf0eae71d5dd612885f8316",
+      "vcs": "git"
+    }
+  },
+  "python": "3.11.2",
+  "cases_sha256": "78c827126dbf48dd8a70346bd9360789cc71f39d2bb6f15968d5c4d6f6fe0fe0",
+  "reference_sha256": "3c4cd800198bfdc625929c211a1ccd745b34ec360ac569f15ddc5cc65ea7c009",
+  "spm_source_sha256": {
+    "Contents.m": "b71d771d5b841deb5754fdf5ed1d2e56a4f56997fe69a2c8176fa0b502dc03c0",
+    "spm_ECdensity.m": "f6f3de7120e138ff503e36f7e8998752bffbae699685914d8e43093bb6d0889e",
+    "spm_P_RF.m": "dfc4d73fe2d972f454626f7da4321962a9bf00d5a145e957b532efa9f28a52bd",
+    "spm_P.m": "1fb950b285078e92a776e3d7a6aac038a8450c851e7a665e5b582daf0dd4d254",
+    "spm_P_Bonf.m": "4d343be3e5c323cab73896a0505f2d79f97c532a5c28ac81fb8edc1512892ffa",
+    "spm_uc_RF.m": "a1d4c14d0a4c272de089affc42970a9e3778e6e191d2f1d27ee40643ef607b2a",
+    "spm_uc.m": "19095c6464cba2e0db4381eb5856e8d225e34c60e4538b1747e89756427074b6",
+    "spm_uc_Bonf.m": "4555f622543120e06593a51ad7b41419990dd8d7821109160b4793beff11417a",
+    "spm_u.m": "ffe005fa759d22a36de8a884cd9a4423dedefaf5c7b40d918151176c3df6f904",
+    "spm_z2p.m": "9a92a545b7b994d98409d37075ff7b0caefb18c2794401d3732d24d80bc91981",
+    "spm_Ncdf.m": "cc08b44511ead71b03b13ef575a6f1d8d1a78c051008bf03fa4795436062c393",
+    "spm_Tcdf.m": "4539fd8421fce1bc60c5f08d016f9612825319a6e3ec08c23bd8571a8a4f3091",
+    "spm_Pcdf.m": "bdd79555d3271ab54fae89465979cf78936570d25eb251ff910c12fbc45f6556",
+    "spm_invNcdf.m": "f90212f79e423a8ef224de3073cc747c7f3e53d4f0b921bef9bac2f49be4b119",
+    "spm_invTcdf.m": "9e18cc6b50ab3448fa7a6f465c53ed8382f2ef0847ae108c9aad1d25fe1dd8a3",
+    "spm_invBcdf.m": "4ae2bf1aa85861791fb8096676b6f906131e191fc3f55558bdce347b018c3306"
+  },
+  "spm_version": "% Version 25.01.02 (SPM25) 23-Jan-2025",
+  "cases": 378,
+  "comparisons": 3780,
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "matlab": "23.2.0.2428915 (R2023b) Update 4",
+  "tolerance_probabilities": {
+    "atol": 2e-12,
+    "rtol": 2e-10
+  },
+  "tolerance_thresholds": {
+    "atol": 2e-07,
+    "rtol": 2e-08
+  },
+  "threshold_methods": {
+    "rft": 273,
+    "bonferroni": 105
+  },
+  "summary": {
+    "ec_raw": {
+      "max_absolute_error": 4.434386885465713e-16,
+      "failures": 0
+    },
+    "ec_used": {
+      "max_absolute_error": 4.434386885465713e-16,
+      "failures": 0
+    },
+    "contributions": {
+      "max_absolute_error": 4.035882739117369e-12,
+      "failures": 0
+    },
+    "expected_ec": {
+      "max_absolute_error": 7.275957614183426e-12,
+      "failures": 0
+    },
+    "p_rft": {
+      "max_absolute_error": 9.325873406851315e-15,
+      "failures": 0
+    },
+    "p_bonferroni": {
+      "max_absolute_error": 1.1435297153639112e-14,
+      "failures": 0
+    },
+    "p_fwe": {
+      "max_absolute_error": 9.325873406851315e-15,
+      "failures": 0
+    },
+    "threshold_rft": {
+      "max_absolute_error": 2.3283064365386963e-10,
+      "failures": 0
+    },
+    "threshold_bonferroni": {
+      "max_absolute_error": 8.881784197001252e-16,
+      "failures": 0
+    },
+    "threshold": {
+      "max_absolute_error": 1.5223378113660146e-12,
+      "failures": 0
+    }
+  },
+  "failures": []
+}

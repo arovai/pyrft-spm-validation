@@ -1,0 +1,4 @@
+The MATLAB exporter calls a separately installed SPM distribution.
+No SPM source code or binaries are bundled. The archived numerical reference was
+produced with SPM25.01.02, Copyright (C) Wellcome Centre for Human Neuroimaging.
+Python comparison infrastructure: 2026. Distributed under GPL-2.0-only.
